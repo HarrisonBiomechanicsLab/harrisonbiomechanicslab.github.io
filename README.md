@@ -18,3 +18,7 @@ The website of the Harrison Biomechanics Lab at Morehouse College. It is plain H
 1. Open a file on GitHub and click the pencil icon.
 2. Change the text between the tags, for example `<p>like this</p>`.
 3. Click **Commit changes**. The live site updates within about 10 minutes.
+
+## Copyright
+
+© 2026 Jacob S. Harrison. All rights reserved. See `LICENSE`.
