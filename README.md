@@ -12,6 +12,7 @@ The website of the Harrison Biomechanics Lab at Morehouse College. It is plain H
 | `contact.html` | Contact details |
 | `style.css` | Colors, fonts and layout for every page |
 | `images/` | Photos |
+| `videos/` | Short video clips |
 
 ## Making an edit
 
