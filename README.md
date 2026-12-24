@@ -1,16 +1,20 @@
-## Hi there 👋
+# Harrison Biomechanics Lab website
 
-<!--
-**HarrisonBiomechanicsLab/HarrisonBiomechanicsLab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+The website of the Harrison Biomechanics Lab at Morehouse College. It is plain HTML and CSS, with nothing to install or build.
 
-Here are some ideas to get you started:
+| File | What it holds |
+| --- | --- |
+| `index.html` | Home page and welcome text |
+| `research.html` | Research themes, papers and data links |
+| `people.html` | Lab members |
+| `teaching.html` | Teaching |
+| `media.html` | Press coverage |
+| `contact.html` | Contact details |
+| `style.css` | Colors, fonts and layout for every page |
+| `images/` | Photos |
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Making an edit
+
+1. Open a file on GitHub and click the pencil icon.
+2. Change the text between the tags, for example `<p>like this</p>`.
+3. Click **Commit changes**. The live site updates within about 10 minutes.

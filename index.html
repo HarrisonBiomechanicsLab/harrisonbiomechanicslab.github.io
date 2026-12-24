@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Harrison Biomechanics Lab</title>
+<meta name="description" content="The Harrison Biomechanics Lab at Morehouse College studies how and why biomechanical systems develop and evolve.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero home"><img src="images/whip-spider.jpg" alt=""><div class="wrap"><h1 class="lab"><a href="index.html">Harrison Biomechanics Lab</a></h1><p>Developmental biomechanics and movement ecology</p></div></header>
+<nav aria-label="Main"><div class="wrap"><a href="research.html">Research</a><a href="people.html">People</a><a href="teaching.html">Teaching</a><a href="media.html">Media</a><a href="contact.html">Contact</a></div></nav>
+<main class="wrap">
+<section class="row"><h2>Welcome!</h2><div><p>The Harrison Lab at Morehouse College merges physiology, biomechanics, physics, developmental biology, and ecology to investigate how and why biomechanical systems develop and evolve.</p>
+<p>We study how mechanical constraints shift throughout an organism's life cycle, and how those shifts feed back into ecological interactions.</p>
+<p class="links"><a href="research.html">Our research</a><a href="people.html">Meet the lab</a></p></div></section>
+<div class="photos"><figure><img src="images/forest-walk.jpg" width="1000" height="1333" loading="lazy" alt="Field course participants looking up into the forest"></figure><figure><img src="images/field-station.jpg" width="1400" height="1050" loading="lazy" alt="Field course group on the steps of a wooden building"></figure><figure><img src="images/field-filming.jpg" width="1000" height="1328" loading="lazy" alt="Two researchers setting up a camera for an experiment"></figure></div>
+<p class="cap">Learning and filming in the field.</p>
+</main>
+<footer><div class="wrap"><p>Department of Biology, Morehouse College<br>830 Westview Drive, Atlanta, GA 30314</p><p><a href="mailto:jacob.harrison@morehouse.edu">jacob.harrison@morehouse.edu</a></p></div></footer>
+<script>
+// Show one of these photos at random on each visit. Add more file names to the list.
+const photos = ["images/whip-spider.jpg", "images/canopy.jpg"];
+document.querySelector(".hero img").src = photos[Math.floor(Math.random() * photos.length)];
+</script>
+</body>
+</html>
