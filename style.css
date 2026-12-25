@@ -1,4 +1,4 @@
-:root{color-scheme:dark;--top:#080506;--bottom:#650f29;--ink:#fbf3f4;--soft:#dcc3c9;--line:rgba(255,255,255,.2);--link:#ffc4d0}
+:root{color-scheme:dark;--top:#2e2c2e;--bottom:#650f29;--ink:#fbf3f4;--soft:#dcc3c9;--line:rgba(255,255,255,.2);--link:#ffc4d0}
 *{box-sizing:border-box;min-width:0}
 html{background:var(--bottom)}body{margin:0;min-height:100vh;background:linear-gradient(var(--top) var(--start,262px),var(--bottom));color:var(--ink);font:17px/1.6 "Schibsted Grotesk",system-ui,sans-serif;overflow-x:clip}
 /* The fade from black to maroon starts under the menu. */
