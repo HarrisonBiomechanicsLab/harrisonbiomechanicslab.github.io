@@ -9,7 +9,7 @@ a{color:var(--link);text-underline-offset:3px}a:focus-visible{outline:3px solid 
 .hero{position:relative;height:200px;background:#171214;color:#fff;display:flex;align-items:flex-end}
 .hero.home{height:calc(100vh - 62px);height:calc(100svh - 62px);min-height:380px;max-height:1000px}
 .hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 35%,rgba(12,6,8,.8))}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 30%,rgba(12,6,8,.62) 78%,rgba(12,6,8,.88))}
 .hero:not(.home)::after{background:linear-gradient(rgba(12,6,8,.35),rgba(12,6,8,.8))}
 .hero .wrap{position:relative;z-index:1;width:100%;padding-bottom:28px}.home .wrap{padding-bottom:48px}
 .lab{font-size:26px;font-weight:700;line-height:1.1}.home .lab{font-size:clamp(34px,5vw,52px);letter-spacing:-.02em}
@@ -31,6 +31,6 @@ ol h3{font-size:18px;line-height:1.35;margin-bottom:4px}ol p{font-size:15px;colo
 .team{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:20px 28px}.team span{display:block;font-size:15px;color:var(--soft)}
 .plain li{padding:8px 0;border-bottom:1px solid var(--line)}
 .row figure{margin-top:22px}.row>div>figure:first-child{margin-top:0}video{display:block;width:100%;height:auto;background:#ddd}.row figure>img{width:100%;max-height:560px;object-fit:cover}.home-of{background:#fff;border-top:1px solid var(--line);padding:26px 0}.home-of img{width:220px}figure+.team{margin-top:28px}
-.pair{display:grid;grid-template-columns:1fr 1fr;gap:14px}.pair figure{margin-top:14px}.pair img{aspect-ratio:3/4}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:14px}.pair figure{margin-top:14px}.pair img{aspect-ratio:3/4}.even{margin-top:22px;gap:18px}.even figure{margin-top:0}.even img,.even video{aspect-ratio:4/3;object-fit:cover}
 footer{background:var(--bottom);color:#fff;padding:32px 0;font-size:15px}footer a{color:#fff}.copy{flex-basis:100%;font-size:14px}footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px 40px}
 @media(max-width:700px){.row,.pi,ol li{grid-template-columns:minmax(0,1fr)}.team{grid-template-columns:repeat(2,minmax(0,1fr))}.pi img{max-width:200px}nav .wrap{gap:0 8px;padding:0 14px;justify-content:space-between}nav a{font-size:13px}.photos{grid-template-columns:minmax(0,1fr);gap:26px}.photos img{height:230px}.lab{font-size:23px}.hero p:last-child{font-size:15px;line-height:1.45}.row{margin-bottom:40px}}
