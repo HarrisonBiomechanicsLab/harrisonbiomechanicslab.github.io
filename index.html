@@ -9,7 +9,7 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header class="hero home"><img src="images/mantis-larva-front.jpg" alt=""><div class="wrap"><h1 class="lab"><a href="index.html">Harrison Biomechanics Lab</a></h1><p>Developmental biomechanics, ecomorphology, and movement in natural environments</p></div></header>
+<header class="hero home"><img src="images/mantis-larva-front.jpg" alt=""><div class="wrap"><h1 class="lab"><a href="index.html">Harrison Biomechanics Lab</a></h1><p>Developmental biomechanics, ecomorphology, and movement in natural environments</p></div><button class="pause" type="button" hidden>Pause photos</button></header>
 <nav aria-label="Main"><div class="wrap"><a href="index.html" aria-current="page">Home</a><a href="research.html">Research</a><a href="people.html">People</a><a href="teaching.html">Teaching</a><a href="media.html">Media</a><a href="contact.html">Contact</a></div></nav>
 <main class="wrap">
 <section class="row"><h2>Welcome!</h2><div><p>The Harrison Lab at Morehouse College merges physiology, biomechanics, physics, developmental biology, and ecology to investigate how and why biomechanical systems develop and evolve.</p>
@@ -19,9 +19,35 @@
 <div class="home-of"><div class="wrap"><a href="https://morehouse.edu/"><img src="images/morehouse-college.png" width="720" height="197" alt="Morehouse College"></a></div></div>
 <footer><div class="wrap"><p>Department of Biology, Morehouse College<br>830 Westview Drive, Atlanta, GA 30314</p><p><a href="mailto:jacob.harrison@morehouse.edu">jacob.harrison@morehouse.edu</a></p><p class="copy">© 2026 Jacob S. Harrison. All rights reserved. Text, photos and videos may not be reused without permission.</p></div></footer>
 <script>
-// Show one of these photos at random on each visit. Add more file names to the list.
-const photos = ["images/mantis-larva-front.jpg", "images/mantis-larva-claw.jpg", "images/mantis-larva-portrait.jpg", "images/whip-spider.jpg", "images/canopy.jpg"];
-document.querySelector(".hero img").src = photos[Math.floor(Math.random() * photos.length)];
+// The opening photos, shown in a new random order on each visit. Add more file names to the list.
+// The number is the part of the photo to keep in view on narrow screens: 0 is the left edge, 100 the right.
+const photos = [
+  ["mantis-larva-front", 50], ["mantis-larva-claw", 50], ["mantis-larva-portrait", 50], ["mantis-larva-dark", 48],
+  ["whip-spider", 50], ["termites", 62], ["canopy", 32], ["ridge", 60], ["marine-station", 42],
+  ["night-fieldwork", 57], ["field-station-lab", 58], ["filming-in-lab", 45], ["handling-animals", 50]
+].sort(() => Math.random() - 0.5);
+const seconds = 6;
+const hero = document.querySelector(".hero"), button = document.querySelector(".pause");
+let now = hero.querySelector("img"), i = 0, playing = !matchMedia("(prefers-reduced-motion: reduce)").matches;
+function show([name, x]) {
+  const next = new Image();
+  next.alt = "";
+  next.style.objectPosition = x + "% 50%";
+  next.src = "images/" + name + ".jpg";
+  return next.decode().then(() => {
+    const old = now;
+    next.className = "in";
+    old.after(next);
+    now = next;
+    setTimeout(() => old.remove(), 1500);
+  }).catch(() => {});
+}
+function label() { button.textContent = playing ? "Pause photos" : "Play photos"; }
+button.hidden = false;
+button.onclick = () => { playing = !playing; label(); };
+label();
+show(photos[0]);
+setInterval(() => { if (playing && !document.hidden) show(photos[i = (i + 1) % photos.length]); }, seconds * 1000);
 </script>
 </body>
 </html>
